@@ -1,0 +1,54 @@
+Kurslar: 
+Ayni paytda
+1. Frontend: 0  --> 
+2. Backend: 3 ta (1 ta guruh)
+3. Cyber security 2+5 = 8 ta (2 ta guruh)
+4. Way2Job: 1 
+5. Online Frontend: 2ta
+
+Frontend -> tushish bor
+    Pilus: ustoz
+    + 1 oy devops
+
+Backent -> o'rtacha
+    Pilus: ustoz
+
+Cyber -> yaxshi ketyapti
+    Pilus: ustoz
+
+Devops -> yaxshi ketyapti
+    Pilus: ustoz
+
+
+1. Frontend + devops -> 
+ - syomka 29 iyul (2-3 ta caeative) (Mehribon & Islombek)
+ - 30 - iyul -> target yoqiladi 1 ta yangi va 2+ eski video (Mehribon)
+ - 1-avgust ikkinchi video montaj + target (Mehribon)
+ - 1.5 - 2 haftada ichida o'quvchilarni jalb qilish (Ezoza)
+
+2. Cyber 
+ - syomka 30 iyul (1 ta caeative) va 2 + eski video (Mehribon & Saad)
+ - 2-avgusttarget yoqiladi 1 ta yangi va 2+ eski video (Mehribon)
+ - admin (Ezoza)
+
+
+3. Beckend 
+ - syomka 31 iyul (1 ta caeative) va 2 + eski video (Mehribon & Alisher)
+ - 5-avgusttarget yoqiladi 1 ta yangi va 2+ eski video (Mehribon)
+ - admin (Ezoza)
+
+
+
+36 ta yangi o'quvchini boshlash
+kelgan o'quvchilarni necha % qolyapti:
+1. Cyber -> 38% -> 
+2. Backend & Frontend => 35% -> 
+
+
+Administration: 10-15 ->
+1. suhbat davomi: 3 minutdan: 10 - 15
+2. Kunlik plan: 30 - 40
+3. Oylik plan: 780 - 1040
+
+
+
